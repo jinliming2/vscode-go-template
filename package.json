@@ -171,7 +171,8 @@
     ],
     "semanticTokenTypes": [
       {
-        "id": "goTemplate"
+        "id": "goTemplate",
+        "description": "Go template"
       },
       {
         "id": "begin",
@@ -185,35 +186,43 @@
       },
       {
         "id": "rawString",
-        "superType": "string"
+        "superType": "string",
+        "description": "Raw string"
       },
       {
         "id": "assignment",
-        "superType": "operator"
+        "superType": "operator",
+        "description": "Assignment operator"
       },
       {
         "id": "pipe",
-        "superType": "operator"
+        "superType": "operator",
+        "description": "Pipe operator"
       },
       {
         "id": "control",
-        "superType": "keyword"
+        "superType": "keyword",
+        "description": "Control keyword"
       },
       {
         "id": "builtin",
-        "superType": "function"
+        "superType": "function",
+        "description": "Built-in function"
       },
       {
         "id": "stringEscape",
-        "superType": "string"
+        "superType": "string",
+        "description": "String escape sequence"
       },
       {
         "id": "unknownEscape",
-        "superType": "string"
+        "superType": "string",
+        "description": "Unknown escape sequence"
       },
       {
         "id": "placeholder",
-        "superType": "string"
+        "superType": "string",
+        "description": "Placeholder"
       }
     ],
     "configuration": {
